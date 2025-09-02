@@ -1,0 +1,22 @@
+{
+  "name": "fund-prog-js",
+  "version": "1.0.0",
+  "description": "Calculadora de propinas - Lab 8 de Fundamentos de Programación JavaScript",
+  "main": "Index.js",
+  "scripts": {
+    "start": "node Index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "javascript",
+    "nodejs",
+    "calculadora",
+    "propinas",
+    "fundamentos-programacion"
+  ],
+  "author": "Tu Nombre",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
